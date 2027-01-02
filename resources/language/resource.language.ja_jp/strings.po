@@ -5,50 +5,50 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: XBMC Addons\n"
-"Report-Msgid-Bugs-To: alanwww1@xbmc.org\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2021-10-25 10:08+0000\n"
-"Last-Translator: Christian Gade <gade@kodi.tv>\n"
+"PO-Revision-Date: 2026-12-25 14:18+0000\n"
+"Last-Translator: Lark8037 <youge1234youta@gmail.com>\n"
 "Language-Team: Japanese <https://kodi.weblate.cloud/projects/kodi-core/service-xbmc-versioncheck/ja_jp/>\n"
 "Language: ja_jp\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 4.8\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi Version Check checks if you are running latest released version."
-msgstr ""
+msgstr "Kodiのバージョンが最新のリリース版かどうかを確認します。"
 
 msgctxt "Addon Description"
 msgid "Kodi Version Check only supports a number of platforms/distros as releases may differ between them. For more information visit the kodi.tv website."
-msgstr ""
+msgstr "リリース状況がプラットフォームやディストリビューションによって異なるため、Kodi Version Checkは一部の環境のみに対応しています。詳細は kodi.tv をご覧ください。"
 
 msgctxt "Addon Disclaimer"
 msgid "Feel free to use this script. For information visit kodi.tv"
-msgstr "このスクリプトをお使いください。詳しくは kodi.tv を参照してください"
+msgstr "このスクリプトはご自由にお使いください。詳細は kodi.tv をご覧ください。"
 
 msgctxt "#32001"
 msgid "We would like to recommend you to upgrade."
-msgstr "アプリのバージョンアップをお勧めします。"
+msgstr "アップグレードをお勧めします。"
 
 msgctxt "#32002"
 msgid "Visit Kodi.tv for more information."
-msgstr "詳しくは Kodi.tv を参照してください。"
+msgstr "詳細は Kodi.tv をご覧ください。"
 
 # empty strings from id 32003 to 32008
 msgctxt "#32009"
 msgid "Would you like to remove this reminder?"
-msgstr ""
+msgstr "このリマインダーを削除しますか？"
 
 msgctxt "#32010"
 msgid "You can enable/disable it through add-on settings."
-msgstr ""
+msgstr "アドオン設定から有効/無効を切り替えられます。"
 
 msgctxt "#32011"
 msgid "Use your package manager(apt) to upgrade."
-msgstr "パッケージマネージャ (apt) を使ってアップグレードしてください。"
+msgstr "パッケージマネージャー（apt）を使ってアップグレードしてください。"
 
 msgctxt "#32012"
 msgid "A new version is available, do you want to upgrade now?"
@@ -56,11 +56,11 @@ msgstr "新しいバージョンがあります。今すぐアップグレード
 
 msgctxt "#32013"
 msgid "Upgrade successful"
-msgstr ""
+msgstr "アップグレードが完了しました"
 
 msgctxt "#32014"
 msgid "Do you want to restart Kodi to finish the upgrade?"
-msgstr "バージョンアップを完了するには Kodi の再起動が必要です。よろしいですか？"
+msgstr "アップグレードを完了するためにKodiを再起動しますか？"
 
 msgctxt "#32015"
 msgid "Do you want to check the repository for a new version?"
@@ -68,7 +68,7 @@ msgstr "新しいバージョンがあるかリポジトリをチェックしま
 
 msgctxt "#32016"
 msgid "There is a newer stable Kodi version available."
-msgstr "Kodi の新しい安定バージョンがあります。"
+msgstr "Kodiの新しい安定版があります。"
 
 msgctxt "#32020"
 msgid "General"
@@ -76,7 +76,7 @@ msgstr "一般"
 
 msgctxt "#32021"
 msgid "Enable Kodi version check?"
-msgstr "Kodi のバージョンチェックを有効にしますか？"
+msgstr "Kodiのバージョンチェックを有効にしますか？"
 
 msgctxt "#32022"
 msgid "Please enter your password"
@@ -84,26 +84,26 @@ msgstr "パスワードを入力"
 
 msgctxt "#32023"
 msgid "Linux: Upgrade complete system"
-msgstr ""
+msgstr "Linux：システム全体をアップグレード"
 
 msgctxt "#32024"
 msgid "Linux: Upgrade using apt"
-msgstr ""
+msgstr "Linux：aptを使用してアップグレード"
 
 #. Used in OK dialog
 msgctxt "#32032"
 msgid "A new stable version of Kodi is available."
-msgstr "Kodi の新しい安定バージョンがあります。"
+msgstr "Kodiの新しい安定版があります。"
 
 #. Direct people to the website. Used in OK dialog
 msgctxt "#32033"
 msgid "Visit http://kodi.tv for more information."
-msgstr "詳しくは http://kodi.tv を参照してください。"
+msgstr "詳細は http://kodi.tv をご覧ください。"
 
 #. For example: "You are using 13.1 prealpha while 13.2 stable is available"
 msgctxt "#32034"
 msgid "Using %s while %s is available."
-msgstr ""
+msgstr "%sを使用中です（%sが利用可能です）。"
 
 #. Used in OK dialog
 msgctxt "#32035"
@@ -113,15 +113,15 @@ msgstr "新しいバージョンへのアップグレードをお勧めします
 # empty strings from id 32036 to 32039
 msgctxt "#32040"
 msgid "Your version %s of the Python cryptography module is too old. You need at least version 1.7."
-msgstr ""
+msgstr "お使いのPython cryptographyモジュール（バージョン%s）は古すぎます。バージョン1.7以上が必要です。"
 
 msgctxt "#32041"
 msgid "Please upgrade your operating system."
-msgstr "お使いの OS をアップグレードしてください。"
+msgstr "お使いのOSをアップグレードしてください。"
 
 msgctxt "#32042"
 msgid "For more information, see https://kodi.wiki/view/Linux"
-msgstr "詳しくは https://kodi.wiki/view/Linux を参照してください"
+msgstr "詳細は https://kodi.wiki/view/Linux をご覧ください。"
 
 # empty strings from id 32025 to 32029
 #~ msgctxt "#32030"
